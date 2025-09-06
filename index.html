@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Proste Fakty</title>
+  <style>
+   
+    #centerImage {
+      position: fixed;       
+      top: 50%;              
+      left: 50%;            
+      transform: translate(-50%, -50%); 
+      width: 400px;          
+      cursor: pointer;
+      z-index: 1000;         
+    }
+  </style>
+</head>
+<body>
+  <h1>Miłosz Witkowski Papierz to sigma</h1>
+  <hr>
+  <h2>A dolar jest jebany</h2>
+  <h2>A dolar jest jebany</h2>
+  <h2>A dolar jest jebany</h2>
+  <h3>A dolar jest jebany</h3>
+  <h3>A dolar jest jebany</h3>
+  <h4>A dolar jest jebany</h4>
+  <h4>A dolar jest jebany</h4>
+  <h4>A dolar jest jebany</h4>
+  <h5>A dolar jest jebany</h5>
+
+  <!-- Duży obrazek na środku, tylko obrazek -->
+  <img id="centerImage" src="dontclick.png" onclick="playMusic()">
+
+  <script>
+    const audio = new Audio("ysn.mp3"); 
+    audio.volume = 1.0; 
+
+    function playMusic() {
+      audio.play();
+    }
+  </script>
+</body>
+</html>
+
+
+
